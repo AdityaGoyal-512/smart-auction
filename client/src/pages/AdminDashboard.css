@@ -1,0 +1,39 @@
+.admin-overview,
+.admin-suspicious,
+.admin-users {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.chart-card {
+  padding: 24px;
+}
+
+.chart-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.reason-cell {
+  max-width: 250px;
+  font-size: 0.8rem;
+  color: var(--danger);
+}
