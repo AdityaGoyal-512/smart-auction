@@ -1,0 +1,37 @@
+.create-auction-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.create-auction-card {
+  padding: 40px;
+}
+
+.create-auction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .create-auction-card {
+    padding: 24px;
+  }
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
